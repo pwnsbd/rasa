@@ -3,7 +3,8 @@ node_modules/
 ui/dist/
 dist/
 dist-electron/
-build/
+build/*
+!build/installer.nsh
 *.log
 npm-debug.log*
 *.tsbuildinfo
